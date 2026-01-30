@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Aashish kashyap
 
-A passionate Cloud Engineer ~DevOps Engineer ~ I am from India
+A passionate Date Analytic ~DevOps Analytic ~ I am from India
 
 Email Me 👉✉️ ashishkashyap119606@gmail.com For Collaboration/Project or Anything Else.🤗🤗
 
