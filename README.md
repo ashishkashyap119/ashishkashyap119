@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Aashish kashyap
 
-A passionate Date Analytic ~DevOps Analytic ~ I am from India
+A passionate Data Analytic ~DevOps Analytic ~ I am from India
 
 Email Me 👉✉️ ashishkashyap119606@gmail.com For Collaboration/Project or Anything Else.🤗🤗
 
