@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Aashish Kashyap<br><br>🎓 MCA Graduate | 📊 Data Analyst | 📈 Power BI Developer<br><br>I am a passionate Data Analyst with 2+ years of experience in Data Analyst, Business Intelligence, and Dashboard Development. <br>Skilled in Power BI, SQL, Tableau, Excel, Python, and Snowflake, <br>I enjoy transforming complex data into actionable business insights <br>that support better decision-making and business growth.<br>My goal is to leverage data-driven insights to solve business problems and create impactful analytical solutions.
+<h3>Hi 👋, I'm Aashish Kashyap<h3></h3><br><br>🎓 MCA Graduate | 📊 Data Analyst | 📈 Power BI Developer<br><br>I am a passionate Data Analyst with 2+ years of experience in Data Analyst, Business Intelligence, and Dashboard Development. <br>Skilled in Power BI, SQL, Tableau, Excel, Python, and Snowflake, <br>I enjoy transforming complex data into actionable business insights <br>that support better decision-making and business growth.<br>My goal is to leverage data-driven insights to solve business problems and create impactful analytical solutions.
 
 
 ## 🌐 Socials:
